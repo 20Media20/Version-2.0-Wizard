@@ -1,0 +1,7 @@
+export const STYLE_PRESETS = {
+  Vintage: "vintage theatre poster, film grain, warm muted inks, serif title, nostalgic",
+  Modern: "sleek contemporary poster, clean layout, bold shapes, high contrast, sans serif",
+  Classic: "traditional playbill, centered layout, elegant typography, balanced palette",
+  Futuristic: "neon accents, abstract light trails, vibrant gradients, sci fi energy",
+  Colourful: "playful, confetti, high saturation, dynamic gradients, energetic composition"
+};
